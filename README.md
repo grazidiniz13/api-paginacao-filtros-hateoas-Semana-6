@@ -1,4 +1,4 @@
-[readme.md](https://github.com/user-attachments/files/36070146/readme.md)[Uploading rea# API REST — Paginação, Ordenação, Filtros e HATEOAS
+# API REST — Paginação, Ordenação, Filtros e HATEOAS
 
 API REST desenvolvida em **Node.js** e **Express** (utilizando ES Modules) e organizada em `src/server.js`, `src/app.js` e `src/routes/produtosRoutes.js` para expor o recurso `/produtos` com paginação (`page` e `limit`, aplicando limite máximo defensivo de `100` itens por página), ordenação dinâmica (`sort` e `order`), filtros exatos (`categoria` e `ativo`), filtros de faixa de preço (`minPrice` e `maxPrice`), metadados padronizados (`data` e `meta`) e links de navegação HATEOAS (`first`, `prev`, `next` e `last`).
 
@@ -72,6 +72,3 @@ Retornar todos os registros de uma só vez pode esgotar a memória RAM do servid
 
 ### Como um padrão consistente de metadados de paginação ajuda no frontend?
 Um contrato previsível em `meta` (`totalItems`, `itemsPerPage`, `currentPage`, `totalPages` e links de navegação) permite criar componentes de paginação genéricos e reutilizáveis, saber exatamente quantas páginas existem, habilitar ou desabilitar botões de anterior e próxima com segurança e navegar entre páginas sem montar URLs manualmente ou depender de regras improvisadas.
-
-## Autores
-- Grazielli Dinizdme.md…]()
